@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semicolyn Support</title>
+  <meta name="description" content="Help with Semicolyn, the SSH and Mosh terminal for iPhone and iPad.">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23161A22'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11' fill='none' stroke='%23D49A5C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #0E1116; --panel: #161A22; --line: #2A323F;
+      --text: #E8EBF0; --muted: #8A93A3; --accent: #D49A5C; --accent-bright: #F2C58A;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      background: var(--bg); color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 640px; margin: 0 auto; padding: clamp(2rem, 6vw, 4.5rem) 1.5rem 3rem; }
+    nav { margin-bottom: 2rem; font-size: .85rem; color: var(--muted); }
+    nav a { color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--text); }
+    h1 { margin: 0 0 1rem; font-size: clamp(1.9rem, 6vw, 2.5rem); font-weight: 650; letter-spacing: -.02em; line-height: 1.15; }
+    h2 { margin: 2.2rem 0 .6rem; font-size: 1.15rem; font-weight: 600; }
+    p, li { color: var(--text); }
+    p { margin: 0 0 1rem; }
+    ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+    li { margin-bottom: .4rem; }
+    a { color: var(--accent-bright); text-decoration: none; border-bottom: 1px solid var(--line); }
+    a:hover { border-color: var(--accent-bright); }
+    strong { font-weight: 600; }
+    .lede { color: var(--accent); font-size: 1.15rem; }
+    .links a { margin-right: 1.25rem; }
+    footer { max-width: 640px; margin: 0 auto; padding: 1.5rem; color: var(--muted); font-size: .82rem; border-top: 1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="/">True Positive</a> / <a href="/semicolyn">Semicolyn</a></nav>
+    <h1>Semicolyn Support</h1>
+    <p>Need help with Semicolyn? Email <a href="mailto:semicolyn@truepositive.dev">semicolyn@truepositive.dev</a>, or open an issue at <a href="https://github.com/ds7n/semicolyn/issues">github.com/ds7n/semicolyn/issues</a>. Please include your iPhone or iPad model, the iOS version, and the Semicolyn version (Settings &gt; About).</p>
+    <h2>Getting connected</h2>
+    <ul>
+      <li><strong>SSH</strong> needs a server running an SSH daemon (OpenSSH or similar) that you can reach from your device.</li>
+      <li><strong>Mosh</strong> also needs <code>mosh-server</code> installed on the server, and the server&#x27;s firewall must allow UDP ports 60000 to 61000.</li>
+      <li><strong>tmux gestures</strong> need tmux on the server. Semicolyn starts or attaches a tmux session for you; your tmux config is not changed.</li>
+    </ul>
+    <h2>Common questions</h2>
+    <p><strong>My key is rejected.</strong> Make sure the public key is in <code>~/.ssh/authorized_keys</code> on the server. To copy a key&#x27;s public half, edit the host in Semicolyn and tap the copy button next to the key.</p>
+    <p><strong>A server with an old SSH version will not connect.</strong> Older algorithms are off by default. Edit the host and turn on &quot;Allow older algorithms&quot; for that host only.</p>
+    <p><strong>I was warned that a host key changed.</strong> The server&#x27;s identity is different from last time. This can mean the server was reinstalled, or that someone is intercepting the connection. Check with the server&#x27;s administrator before you continue.</p>
+    <p><strong>How do I remove everything?</strong> Settings &gt; Suggestions &amp; Privacy &gt; Erase All Data.</p>
+    <p><strong>Does Semicolyn cost anything?</strong> No. It is free and open source.</p>
+    <h2>Privacy</h2>
+    <p>Semicolyn collects no data. See the privacy policy: <a href="https://truepositive.dev/semicolyn/privacy">https://truepositive.dev/semicolyn/privacy</a>.</p>
+
+  </main>
+  <footer>© 2026 True Positive LLC · <a href="/semicolyn/privacy">Privacy</a> · <a href="/semicolyn/support">Support</a></footer>
+</body>
+</html>
